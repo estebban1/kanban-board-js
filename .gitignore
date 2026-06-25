@@ -1,0 +1,9 @@
+
+`.gitignore`:
+
+```txt
+node_modules/
+dist/
+.env
+.vscode/
+.DS_Store
